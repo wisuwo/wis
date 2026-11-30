@@ -15,44 +15,47 @@
 
     ]
   },
-  "Gallery": [
-    {
-      "title": "Career Development Panel",
-      "largeImage": "img/portfolio/career-development-panel.png",
-      "smallImage": "img/portfolio/career-development-panel.png",
-      "eventType": "current"
-    },
-    {
-      "title": "Pilates Night",
-      "largeImage": "img/portfolio/pilates-night.jpg",
-      "smallImage": "img/portfolio/pilates-night.jpg",
-      "eventType": "current"
-    },
-    {
-      "title": "AGM",
-      "largeImage": "img/portfolio/agm.png",
-      "smallImage": "img/portfolio/agm.png",
-      "eventType": "current"
-    },
-    {
-      "title": "Bar Night",
-      "largeImage": "img/portfolio/bar-night.png",
-      "smallImage": "img/portfolio/bar-night.png",
-      "eventType": "past"
-    },
-    {
-      "title": "Starry Night",
-      "largeImage": "img/portfolio/starry-night.jpeg",
-      "smallImage": "img/portfolio/starry-night.jpeg",
-      "eventType": "past"
-    },
-    {
-      "title": "The Art of Creation Exhibit",
-      "largeImage": "img/portfolio/Art of Creation.png",
-      "smallImage": "img/portfolio/Art of Creation.png",
-      "eventType": "past"
-    }
-  ],
+  
+ 
+"Gallery": [
+  {
+    "title": "Cocoa and Cram",
+    "largeImage": "img/portfolio/cocoa.png",
+    "smallImage": "img/portfolio/cocoa.png",
+    "eventType": "current"
+  },
+  {
+    "title": "Sisters in Science",
+    "largeImage": "img/portfolio/sistersinscience.png",
+    "smallImage": "img/portfolio/sistersinscience.png",
+    "eventType": "current"
+  },
+  {
+    "title": "Career Development Panel",
+    "largeImage": "img/portfolio/career-development-panel.png",
+    "smallImage": "img/portfolio/career-development-panel.png",
+    "eventType": "current"
+  },
+  {
+    "title": "Pilates Night",
+    "largeImage": "img/portfolio/pilates-night.jpg",
+    "smallImage": "img/portfolio/pilates-night.jpg",
+    "eventType": "past"
+  },
+  {
+    "title": "AGM",
+    "largeImage": "img/portfolio/agm.png",
+    "smallImage": "img/portfolio/agm.png",
+    "eventType": "past"
+  },
+  {
+    "title": "Bar Night",
+    "largeImage": "img/portfolio/bar-night.png",
+    "smallImage": "img/portfolio/bar-night.png",
+    "eventType": "past"
+  }
+],
+
   "Newsletters": [
     {
       "title": "February 2026",
