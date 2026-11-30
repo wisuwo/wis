@@ -40,30 +40,18 @@
     "title": "Pilates Night",
     "largeImage": "img/portfolio/pilates-night.jpg",
     "smallImage": "img/portfolio/pilates-night.jpg",
-    "eventType": "current"
+    "eventType": "past"
   },
   {
     "title": "AGM",
     "largeImage": "img/portfolio/agm.png",
     "smallImage": "img/portfolio/agm.png",
-    "eventType": "current"
+    "eventType": "past"
   },
   {
     "title": "Bar Night",
     "largeImage": "img/portfolio/bar-night.png",
     "smallImage": "img/portfolio/bar-night.png",
-    "eventType": "past"
-  },
-  {
-    "title": "Starry Night",
-    "largeImage": "img/portfolio/starry-night.jpeg",
-    "smallImage": "img/portfolio/starry-night.jpeg",
-    "eventType": "past"
-  },
-  {
-    "title": "The Art of Creation Exhibit",
-    "largeImage": "img/portfolio/Art of Creation.png",
-    "smallImage": "img/portfolio/Art of Creation.png",
     "eventType": "past"
   }
 ],
