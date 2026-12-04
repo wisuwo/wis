@@ -14,6 +14,7 @@ import ImageGallery from "./components/imagegallery";
 import { Join } from "./components/join";
 import { Newsletter } from "./components/newsletter";
 import { Sponsors } from "./components/Sponsors";
+import { Announcements } from "./components/announcements";
 import PastNewsletters from "./components/pastnewsletters";
 import { Contact } from "./components/contact";
 import { Footer } from "./components/footer";
@@ -102,6 +103,7 @@ const HomePage = ({ landingPageData }) => (
   <>
     <Navigation />
     <Header data={landingPageData.Header} />
+        <Announcements />
     <About data={landingPageData.About} />
     <Team data={landingPageData.Team} />
     <Gallery data={landingPageData.Gallery} />
